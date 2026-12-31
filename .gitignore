@@ -1,0 +1,21 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Shell history / dumps
+.zsh_history
+.zcompdump*
+.zsh_sessions/
+
+# Local secrets / machine-specific
+config/opencode/service.json
+.env
+.env.*
+*.key
+*.pem
+
+# Caches
+**/cache/
+**/Cache/

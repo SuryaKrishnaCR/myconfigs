@@ -1,0 +1,25 @@
+gui:
+  theme:
+    activeBorderColor:
+      - '#7aa2f7' # blue
+      - bold
+    inactiveBorderColor:
+      - '#414868' # terminal_black
+    optionsTextColor:
+      - '#7aa2f7' # blue
+    selectedLineBgColor:
+      - '#2e3c64' # dark background highlight
+    selectedRangeBgColor:
+      - '#2e3c64' # dark background highlight
+    cherryPickedCommitFgColor:
+      - '#ff9e64' # orange
+    cherryPickedCommitBgColor:
+      - '#bb9af7' # purple
+    markedBaseCommitFgColor:
+      - '#ff9e64' # orange
+    markedBaseCommitBgColor:
+      - '#e0af68' # yellow
+    unstagedChangesColor:
+      - '#f7768e' # red
+    defaultFgColor:
+      - '#c0caf5' # fg
