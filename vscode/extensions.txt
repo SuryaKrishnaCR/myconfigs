@@ -1,0 +1,11 @@
+bradlc.vscode-tailwindcss
+dart-code.dart-code
+dart-code.flutter
+esbenp.prettier-vscode
+fabiospampinato.vscode-todo-plus
+felixangelov.bloc
+golang.go
+jeroen-meijer.pubspec-assist
+kisstkondoros.vscode-gutter-preview
+oracle.oracle-java
+ritwickdey.liveserver
