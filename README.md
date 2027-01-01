@@ -1,6 +1,6 @@
 # myconfigs
 
-Personal terminal and editor configuration files for setting up a new laptop.
+Personal terminal and editor configuration files.
 
 ## What's included
 
